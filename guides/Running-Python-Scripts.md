@@ -14,10 +14,12 @@ If you use Windows 11, google "Show file extensions Windows 11" :^)
 
 ## PowerShell Current Working Directory
 Placing a script inside the correct directory usually isn't enough. You must also have the PowerShell terminal be running in that same directory.
+
 [[/images/guides/Running-Python-Scripts/CurrentWorkingDirectory.png]]
 
 You can easily launch PowerShell with correct CWD by navigating to that correct directory in the File Explorer and typing "PowerShell" in the address bar.
 
+https://github.com/Petrascyll/hsr-scripts/assets/124032137/eab08db7-d35a-4f75-ad0e-ac8613c17b1a
 
 ## Ensure your python installation is functional
 The "Python" command may have a different name depending on your installation. To learn what it is, open PowerShell and run
