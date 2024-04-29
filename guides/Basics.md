@@ -66,3 +66,6 @@ For example, to run `hsr_fix.2.1.py` script, I'd put it in the same directory as
 ```powershell
 python hsr_fix.2.1.py
 ```
+
+https://github.com/Petrascyll/hsr-scripts/assets/124032137/e4e4cdfa-9e9a-4db1-8de9-043293a17195
+
