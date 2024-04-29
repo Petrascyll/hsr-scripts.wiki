@@ -7,11 +7,14 @@
 
 
 ## Enable file extensions in Windows Explorer
-You can learn the type of a file, and consequently how to use it, by reading its file name extension.
+You can learn the type of a file, and consequently how to use it, by reading its file name extension. Enable it in the "View" tab of Windows Explorer and by ticking "File Name Extensions" in the "Show/Hide" section like so:
 
 [[/images/guides/Running-Python-Scripts/FileExtensions.png]]
 
-If you use Windows 11, google "Show file extensions Windows 11" :^)
+If you use Windows 11, type this in google :^) 
+```
+Show file extensions Windows 11
+```
 
 
 ## Launching PowerShell at a Certain Directory
@@ -49,3 +52,17 @@ If none of the commands work, then refer to [Python Installation](#Python-Instal
 Zip and 7z files are basically compressed folders (archives), so to access and interact with what's inside, you have to extract the content of the archive into a normal folder. Zip files can be extracted by right-clicking the file and using the Windows built-in "Extract All" button, but to extract 7z files, you'll need 7zip installed https://www.7-zip.org/download.html. Pick either the first or second download link depending on if your PC is 64bit or 32bit (get the 64bit version if you're not certain). Afterwards, you can similarly right-click both 7z and zip files, and extract them using 7zip.
 
 [[/images/guides/Running-Python-Scripts/ExtractingArchives.png]]
+
+## Running Python Scripts
+See first:
+- [Python Installation](#Python-Installation)
+- [Testing if Python is Properly Installed](#Testing-if-Python-is-Properly-Installed)
+- [Launching PowerShell at a Certain Directory](#Launching-PowerShell-at-a-Certain-Directory)
+- [Zip/7z Archives](#Zip/7z-Archives)
+
+and once you're ready, place the python script inside the directory you want to run it in, and launch PowerShell in the same directory. To run it, type `py`, `python`, or `python3` depending on your Python installation, and then the script name and hit enter.
+
+For example, to run `hsr_fix.2.1.py` script, I'd put it in the same directory as the broken mod or in the mods directory, launch PowerShell there, and enter
+```powershell
+python hsr_fix.2.1.py
+```
