@@ -1,10 +1,8 @@
-# OS Basics
-
 ### Table of Contents
-- [Enable File Extensions in Windows Explorer](Enable-File-Extensions-In-Windows-Explorer)
-- [Launching PowerShell at a Certain Directory](Launching-PowerShell-at-a-Certain-Directory)
-- [Python Installation](Python-Installation)
-- [Testing if Python is Properly Installed](Testing-if-Python-is-Properly-Installed)
+- [Enable File Extensions in Windows Explorer](#Enable-File-Extensions-In-Windows-Explorer)
+- [Launching PowerShell at a Certain Directory](#Launching-PowerShell-at-a-Certain-Directory)
+- [Python Installation](#Python-Installation)
+- [Testing if Python is Properly Installed](#Testing-if-Python-is-Properly-Installed)
 - Zip files
 
 
