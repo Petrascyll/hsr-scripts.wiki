@@ -4,6 +4,7 @@
 - [Python Installation](#Python-Installation)
 - [Testing if Python is Properly Installed](#Testing-if-Python-is-Properly-Installed)
 - [Zip/7z Archives](#Zip/7z-Archives)
+- [Running Python Scripts](#Running-Python-Scripts)
 
 
 ## Enable file extensions in Windows Explorer
