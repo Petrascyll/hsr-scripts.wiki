@@ -1,10 +1,14 @@
-# How to run .py files
-Text
+# OS Basics
+
+### Table of Contents
+- [Enable File Extensions in Windows Explorer](Enable-File-Extensions-In-Windows-Explorer)
+- [Launching PowerShell at a Certain Directory](Launching-PowerShell-at-a-Certain-Directory)
+- [Python Installation](Python-Installation)
+- [Testing if Python is Properly Installed](Testing-if-Python-is-Properly-Installed)
+- Zip files
 
 
-## You may need to extract the .py from a zip archive first
-
-## [Optional] Turn on file extensions
+## Enable file extensions in Windows Explorer
 You can learn the type of a file, and consequently how to use it, by reading its file name extension.
 
 [[/images/guides/Running-Python-Scripts/FileExtensions.png]]
@@ -12,12 +16,12 @@ You can learn the type of a file, and consequently how to use it, by reading its
 If you use Windows 11, google "Show file extensions Windows 11" :^)
 
 
-## PowerShell Current Working Directory
-Placing a script inside the correct directory usually isn't enough. You must also have the PowerShell terminal be running in that same directory.
+## Launching PowerShell at a Certain Directory
+PowerShell runs whatever you throw at it at its **Current Working Directory** (CWD), so you'll want PowerShell's CWD be at the same directory that has your Python Script, or whatever you want to run, directly inside it.
 
 [[/images/guides/Running-Python-Scripts/CurrentWorkingDirectory.png]]
 
-You can easily launch PowerShell with correct CWD by navigating to that correct directory in the File Explorer and typing "PowerShell" in the address bar.
+You can easily launch PowerShell with a certain CWD by navigating to that directory in the File Explorer and typing "PowerShell" in the address bar.
 
 https://github.com/Petrascyll/hsr-scripts/assets/124032137/eab08db7-d35a-4f75-ad0e-ac8613c17b1a
 
@@ -26,7 +30,7 @@ To run Python scripts, you have to have Python installed and **at least version 
 
 [[/images/guides/Running-Python-Scripts/PythonInstall.png]]
 
-## Testing Python is Installed Properly
+## Testing if Python is Properly Installed
 The name of your Python installation will either be `py`, `python`, or `python3`. To learn what it is, launch PowerShell and try running all those commands.
 ```powershell
 py --version
@@ -42,8 +46,3 @@ The command with the name that displays the version number of your Python instal
 https://github.com/Petrascyll/hsr-scripts/assets/124032137/4a8103bf-9eae-490c-b45f-f8dc42448367
 
 If none of the commands work, then refer to [Python Installation](#Python-Installation) to (re)install Python.
-
-
-## Place script in same directory
-## Run it
-
