@@ -22,7 +22,7 @@ You can easily launch PowerShell with correct CWD by navigating to that correct 
 https://github.com/Petrascyll/hsr-scripts/assets/124032137/eab08db7-d35a-4f75-ad0e-ac8613c17b1a
 
 ## Python Installation
-To run Python scripts, you have to have Python installed. Download the latest Python version from https://www.python.org/downloads/ and run the installer. **Make sure you tick the "Add python.exe to PATH" checkbox.**
+To run Python scripts, you have to have Python installed and **at least version 3.6**. Download the latest Python version from https://www.python.org/downloads/ and run the installer. **Make sure you tick the "Add python.exe to PATH" checkbox.**
 
 [[/images/guides/Running-Python-Scripts/PythonInstall.png]]
 
@@ -41,7 +41,7 @@ The command with the name that displays the version number of your Python instal
 
 https://github.com/Petrascyll/hsr-scripts/assets/124032137/4a8103bf-9eae-490c-b45f-f8dc42448367
 
-If none of the commands work, then refer to [[Python Installation]] to (re)install Python.
+If none of the commands work, then refer to [[Running-Python-Scripts#Python-Installation]] to (re)install Python.
 
 
 ## Place script in same directory
