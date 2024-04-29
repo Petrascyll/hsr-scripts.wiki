@@ -15,7 +15,7 @@ If you use Windows 11, google "Show file extensions Windows 11" :^)
 
 
 ## Launching PowerShell at a Certain Directory
-PowerShell runs whatever you throw at it at its **Current Working Directory** (CWD), so you'll want PowerShell's CWD be at the same directory that has your Python Script, or whatever you want to run, directly inside it.
+PowerShell runs whatever you throw at it at its **Current Working Directory** (CWD), so you'll want this CWD be the same directory that has directly inside it your Python script, or whatever that is you want to run.
 
 [[/images/guides/Running-Python-Scripts/CurrentWorkingDirectory.png]]
 
@@ -24,12 +24,12 @@ You can easily launch PowerShell with a certain CWD by navigating to that direct
 https://github.com/Petrascyll/hsr-scripts/assets/124032137/eab08db7-d35a-4f75-ad0e-ac8613c17b1a
 
 ## Python Installation
-To run Python scripts, you have to have Python installed and **at least version 3.6**. Download the latest Python version from https://www.python.org/downloads/ and run the installer. **Make sure you tick the "Add python.exe to PATH" checkbox.**
+To run Python scripts, you have to have **at least version 3.6** of Python installed. If you don't, download the latest Python version from https://www.python.org/downloads/ and run the installer. **Make sure you tick the "Add python.exe to PATH" checkbox.**
 
 [[/images/guides/Running-Python-Scripts/PythonInstall.png]]
 
 ## Testing if Python is Properly Installed
-The name of your Python installation will either be `py`, `python`, or `python3`. To learn what it is, launch PowerShell and try running all those commands.
+Your Python installation must be at least version 3.6, and the name you'll use in PowerShell to use Python will be either `py`, `python`, or `python3`. To learn what it is, launch PowerShell and try running all those commands.
 ```powershell
 py --version
 ```
@@ -39,7 +39,7 @@ python --version
 ```powershell
 python3 --version
 ```
-The command with the name that displays the version number of your Python installation instead of an error has the name you're looking for. For example, Python is available under the `python` name in my installation, and it is version `3.10.1`:
+The command that displays the version number of your Python installation instead of an error has the name you're looking for. For example, my Python installation is available via PowerShell under the `python` name, and it is of version `3.10.1`:
 
 https://github.com/Petrascyll/hsr-scripts/assets/124032137/4a8103bf-9eae-490c-b45f-f8dc42448367
 
