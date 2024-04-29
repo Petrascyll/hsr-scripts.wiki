@@ -39,6 +39,10 @@ python3 --version
 ```
 The command with the name that displays the version number of your Python installation instead of an error has the name you're looking for. For example, Python is available under the `python` name in my installation, and it is version `3.10.1`:
 
+https://github.com/Petrascyll/hsr-scripts/assets/124032137/4a8103bf-9eae-490c-b45f-f8dc42448367
+
+If none of the commands work, then refer to [[Python Installation]] to (re)install Python.
+
 
 ## Place script in same directory
 ## Run it
