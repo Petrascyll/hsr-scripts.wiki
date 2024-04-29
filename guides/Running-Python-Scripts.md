@@ -3,7 +3,7 @@
 - [Launching PowerShell at a Certain Directory](#Launching-PowerShell-at-a-Certain-Directory)
 - [Python Installation](#Python-Installation)
 - [Testing if Python is Properly Installed](#Testing-if-Python-is-Properly-Installed)
-- Zip files
+- [Zip/7z Archives](#Zip/7z-Archives)
 
 
 ## Enable file extensions in Windows Explorer
@@ -29,7 +29,7 @@ To run Python scripts, you have to have **at least version 3.6** of Python insta
 [[/images/guides/Running-Python-Scripts/PythonInstall.png]]
 
 ## Testing if Python is Properly Installed
-Your Python installation must be at least version 3.6, and the name you'll use in PowerShell to use Python will be either `py`, `python`, or `python3`. To learn what it is, launch PowerShell and try running all those commands.
+Your Python installation must be at least version `3.6`, and the name you'll use in PowerShell to use Python will be either `py`, `python`, or `python3`. To learn what it is, launch PowerShell and try running all those commands.
 ```powershell
 py --version
 ```
@@ -44,3 +44,8 @@ The command that displays the version number of your Python installation instead
 https://github.com/Petrascyll/hsr-scripts/assets/124032137/4a8103bf-9eae-490c-b45f-f8dc42448367
 
 If none of the commands work, then refer to [Python Installation](#Python-Installation) to (re)install Python.
+
+## Zip/7z Archives
+Zip and 7z files are basically compressed folders (archives), so to access and interact with what's inside, you have to extract the content of the archive into a normal folder. Zip files can be extracted by right-clicking the file and using the Windows built-in "Extract All" button, but to extract 7z files, you'll need 7zip installed https://www.7-zip.org/download.html. Pick either the first or second download link depending on if your PC is 64bit or 32bit (get the 64bit version if you're not certain). Afterwards, you can similarly right-click both 7z and zip files, and extract them using 7zip.
+
+[[/images/guides/Running-Python-Scripts/ExtractingArchives.png]]
