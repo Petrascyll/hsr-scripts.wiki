@@ -41,7 +41,7 @@ The command with the name that displays the version number of your Python instal
 
 https://github.com/Petrascyll/hsr-scripts/assets/124032137/4a8103bf-9eae-490c-b45f-f8dc42448367
 
-If none of the commands work, then refer to [[Running-Python-Scripts#Python-Installation]] to (re)install Python.
+If none of the commands work, then refer to [Python Installation](#Python-Installation) to (re)install Python.
 
 
 ## Place script in same directory
