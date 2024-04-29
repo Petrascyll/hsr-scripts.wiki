@@ -1,4 +1,4 @@
-### Table of Contents
+## Table of Contents
 - [Enable File Extensions in Windows Explorer](#Enable-File-Extensions-In-Windows-Explorer)
 - [Launching PowerShell at a Certain Directory](#Launching-PowerShell-at-a-Certain-Directory)
 - [Python Installation](#Python-Installation)
