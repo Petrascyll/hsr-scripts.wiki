@@ -21,12 +21,23 @@ You can easily launch PowerShell with correct CWD by navigating to that correct 
 
 https://github.com/Petrascyll/hsr-scripts/assets/124032137/eab08db7-d35a-4f75-ad0e-ac8613c17b1a
 
-## Ensure your python installation is functional
-The "Python" command may have a different name depending on your installation. To learn what it is, open PowerShell and run
+## Python Installation
+To run Python scripts, you have to have Python installed. Download the latest Python version from https://www.python.org/downloads/ and run the installer. **Make sure you tick the "Add python.exe to PATH" checkbox.**
 
-python --version
+[[/images/guides/Running-Python-Scripts/PythonInstall.png]]
+
+## Testing Python is Installed Properly
+The name of your Python installation will either be `py`, `python`, or `python3`. To learn what it is, launch PowerShell and try running all those commands.
+```powershell
 py --version
+```
+```powershell
+python --version
+```
+```powershell
 python3 --version
+```
+The command with the name that displays the version number of your Python installation instead of an error has the name you're looking for. For example, Python is available under the `python` name in my installation, and it is version `3.10.1`:
 
 
 ## Place script in same directory
